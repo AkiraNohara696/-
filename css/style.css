@@ -1,0 +1,36 @@
+*{
+  margin: 0;
+  padding: 0%;
+}
+
+#container {
+  width: 1120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: auto;
+  gap: 40px;
+  margin-top: 120px;
+  font-family: "Open Sans", sans-serif;
+}
+
+#titlepage h3{
+  color: #E1624F;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#titlepage h1{
+  color: #1B1B1B;
+  font-weight: bold;
+  font-size: 36px;
+}
+
+#description-image img{
+  height: 660px; 
+  margin-bottom: 20px;
+}
+
+#description-image p{
+  text-align: center;
+}
